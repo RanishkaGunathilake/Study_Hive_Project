@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHive</title>
+    <link rel="stylesheet" href="demonstratorSupport.css">
+</head>
+<body>
+    <div class="container">
+        <a href="dashboard.html" id="db">DashBoard</a>
+        <a href="signin.html" id="lg">Logout</a>
+        <header class="banner">
+            <h1>Demonstrator Support</h1>
+            <p>Manage Groups and Assign Tasks</p>
+        </header>
+
+        <section class="groupManagement">
+            <h2>Manage Student Groups</h2>
+            <div class="groupList">
+                <div class="groupCard">
+                    <h3>Group 1: Mathematics</h3>
+                    <p>Review group progress, assign tasks, and upload materials.</p>
+                    <button class="manageButton">Manage Group</button>
+                </div>
+                <div class="groupCard">
+                    <h3>Group 2: Physics</h3>
+                    <p>Review group progress, assign tasks, and upload materials.</p>
+                    <button class="manageButton">Manage Group</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="assignTask">
+            <h2>Assign Tasks</h2>
+            <form action="#" method="post" class="taskForm">
+                <div class="formGroup">
+                    <label for="taskName">Task Name</label>
+                    <input type="text" id="task-name" name="taskName" placeholder="Enter task name" required>
+                </div>
+                <div class="formGroup">
+                    <label for="deadline">Deadline</label>
+                    <input type="date" id="deadline" name="deadline" required>
+                </div>
+                <button type="submit" class="submitButton">Assign Task</button>
+            </form>
+        </section>
+    </div>
+</body>
+</html>

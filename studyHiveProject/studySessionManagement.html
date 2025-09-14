@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHive</title>
+    <link rel="stylesheet" href="studySessionManagement.css">
+</head>
+<body>
+    <div class="container">
+        <a href="dashboard.html" id="db">DashBoard</a>
+        <a href="signin.html" id="lg">Logout</a>
+        <header class="banner">
+            <h1>Study Session Management</h1>
+            <p>Organize your study schedule and track your progress efficiently</p>
+        </header>
+
+        <section class="scheduleSection">
+            <h2>Schedule a New Study Session</h2>
+            <form class="scheduleForm">
+                <div class="formGroup">
+                    <label for="sessionTopic">Session Topic:</label>
+                    <input type="text" id="sessionTopic" placeholder="Enter topic name" required>
+                </div>
+                <div class="formGroup">
+                    <label for="sessionDate">Date:</label>
+                    <input type="date" id="sessionDate" required>
+                </div>
+                <div class="formGroup">
+                    <label for="sessionTime">Time:</label>
+                    <input type="time" id="sessionTime" required>
+                </div>
+                <div class="formGroup">
+                    <label for="sessionDuration">Duration (hours):</label>
+                    <input type="number" id="sessionDuration" placeholder="Enter duration" min="1" max="8" required>
+                </div>
+                <button type="submit" class="submitButton">Schedule Session</button>
+            </form>
+        </section>
+
+        <section class="upcomingSection">
+            <h2>Upcoming Study Sessions</h2>
+            <div class="sessionList scrollable">
+                <div class="sessionCard">
+                    <h3>Database Optimization</h3>
+                    <p>Date: 2024-12-12 | Time: 10:00 AM</p>
+                    <p>Duration: 2 hours</p>
+                    <button class="manageButton">Manage</button>
+                </div>
+                <div class="sessionCard">
+                    <h3>Machine Learning Basics</h3>
+                    <p>Date: 2024-12-13 | Time: 3:00 PM</p>
+                    <p>Duration: 3 hours</p>
+                    <button class="manageButton">Manage</button>
+                </div>
+                <div class="sessionCard">
+                    <h3>Cloud Computing Fundamentals</h3>
+                    <p>Date: 2024-12-15 | Time: 5:00 PM</p>
+                    <p>Duration: 1.5 hours</p>
+                    <button class="manageButton">Manage</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="pastSessionSection">
+            <h2>Past Study Sessions</h2>
+            <div class="sessionList scrollable">
+                <div class="sessionCard">
+                    <h3>Advanced Algorithms</h3>
+                    <p>Date: 2024-11-25 | Time: 2:00 PM</p>
+                    <p>Duration: 3 hours</p>
+                    <button class="manageButton">View Summary</button>
+                </div>
+                <div class="sessionCard">
+                    <h3>Data Structures Review</h3>
+                    <p>Date: 2024-11-20 | Time: 10:00 AM</p>
+                    <p>Duration: 2.5 hours</p>
+                    <button class="manageButton">View Summary</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="timerSection">
+            <h2>Study Timer</h2>
+            <div class="timerBox">
+                <h3 id="timerDisplay">00:00:00</h3>
+                <div class="timerButtons">
+                    <button class="startButton">Start</button>
+                    <button class="pauseButton">Pause</button>
+                    <button class="resetButton">Reset</button>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

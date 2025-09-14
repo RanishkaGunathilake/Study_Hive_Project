@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHive</title>
+    <link rel="stylesheet" href="studyGroups.css">
+</head>
+<body>
+    <div class="container">
+        <a href="dashboard.html" id="db">DashBoard</a>
+        <a href="signin.html" id="lg">Logout</a>
+        <header class="banner">
+            <h1>Study Groups</h1>
+            <p>Collaborative Learning and Study Groups</p>
+        </header>
+
+        <section class="groupManagement">
+            <h2>Create a Study Group</h2>
+            <form action="#" method="post" class="groupForm">
+                <div class="formGroup">
+                    <label for="groupName">Group Name</label>
+                    <input type="text" id="groupName" name="groupName" placeholder="Enter group name" required>
+                </div>
+                <div class="formGroup">
+                    <label for="topic">Topic</label>
+                    <input type="text" id="topic" name="topic" placeholder="Enter subject or topic" required>
+                </div>
+                <button type="submit" class="submitButton">Create Group</button>
+            </form>
+        </section>
+
+        <section class="groupList">
+            <h2>Join Existing Groups</h2>
+            <div class="scrollable">
+                <div class="groupCard">
+                    <h3>Group 1: Mathematics</h3>
+                    <p>Join this group for collaborative learning on Calculus and Algebra.</p>
+                    <button class="joinButton">Join Group</button>
+                </div>
+                <div class="groupCard">
+                    <h3>Group 2: Physics</h3>
+                    <p>Join this group to discuss Mechanics and Thermodynamics.</p>
+                    <button class="joinButton">Join Group</button>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

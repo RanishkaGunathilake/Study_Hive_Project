@@ -1,0 +1,189 @@
+body {
+    font-family: cursive;
+    margin: 0;
+    padding: 0;
+    background-color: #ff914d;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    background: #333333;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+#db{
+    color: #ff914d;
+    font-size: 18px;
+    position: absolute;
+    left: 144px;
+    top: 39px;
+    padding-bottom: 0;   
+}
+#lg{
+    color: #ff914d;
+    font-size: 18px;
+    position: absolute;
+    right: 140px;
+    top: 39px;
+    padding-bottom: 0;  
+}
+#lg:hover{
+    color: #e87530;
+}
+#db:hover{
+    color: #e87530;
+}
+
+.banner {
+    text-align: center;
+    background-color: #ff914d;
+    color: #333333;
+    padding: 30px 20px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+
+.banner h1 {
+    font-size: 2.5em;
+    margin: 0 0 10px;
+}
+
+.banner p {
+    font-size: 1.2em;
+    margin: 0;
+}
+
+.forumSection {
+    margin-bottom: 40px;
+}
+
+.forumHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.forumHeader h2 {
+    font-size: 2em;
+    color: #ff914d;
+}
+
+.newThreadButton {
+    background-color: #ff914d;
+    color: #333333;
+    font-size: 1em;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.newThreadButton:hover {
+    background-color: #e87530;
+}
+
+.scrollable {
+    max-height: 300px;
+    overflow-y: scroll;
+    border: 1px solid #ff914d;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #333;
+}
+
+.forumCard {
+    background: #333;
+    border: 2px solid #ff914d;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.forumCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.forumCard h3 {
+    margin: 0 0 10px;
+    color: #ff914d;
+}
+
+.forumCard p {
+    margin: 0 0 15px;
+    color: antiquewhite;
+}
+
+.viewButton {
+    background-color: #ff914d;
+    color: antiquewhite;
+    font-size: 1em;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.exploreButton {
+    background-color: #ff914d;
+    color: antiquewhite;
+    font-size: 1em;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.viewButton:hover {
+    background-color: #333333;
+}
+
+.exploreButton:hover {
+    background-color: #333333;
+}
+
+.actionButtons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.backButton {
+    background-color: #ff914d;
+    color: #333333;
+    font-size: 1.2em;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.refreshButton {
+    background-color: #ff914d;
+    color: #333333;
+    font-size: 1.2em;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.backButton:hover {
+    background-color: #e87530;
+}
+
+.refreshButton:hover {
+    background-color: #e87530;
+}

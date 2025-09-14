@@ -1,0 +1,222 @@
+body {
+    font-family: cursive;
+    margin: 0;
+    padding: 0;
+    background-color: #ff914d;
+    color: antiquewhite;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 40px;
+    background: #333333;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+#db{
+    color: #ff914d;
+    font-size: 18px;
+    position: absolute;
+    left: 144px;
+    top: 39px;
+    padding-bottom: 0;   
+}
+#lg{
+    color: #ff914d;
+    font-size: 18px;
+    position: absolute;
+    right: 140px;
+    top: 39px;
+    padding-bottom: 0;  
+}
+#lg:hover{
+    color: #e87530;
+}
+#db:hover{
+    color: #e87530;
+}
+
+.banner {
+    text-align: center;
+    background-color: #ff914d;
+    color: #333333;
+    padding: 30px 20px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+
+.banner h1 {
+    font-size: 2.5em;
+    margin: 0 0 10px;
+}
+
+.banner p {
+    font-size: 1.2em;
+    margin: 0;
+}
+
+.scheduleSection {
+    margin-bottom: 40px;
+}
+
+.upcomingSection {
+    margin-bottom: 40px;
+}
+
+.pastSessionSection {
+    margin-bottom: 40px;
+}
+
+.timerSection {
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 1.8em;
+    color: #ff914d;
+    margin-bottom: 20px;
+}
+
+.scheduleForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    background-color: #333;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ff914d;
+    border-radius: 8px;
+}
+
+.submitButton {
+    background-color: #ff914d;
+    color: #333333;
+    font-size: 1em;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submitButton:hover {
+    background-color: #e87530;
+}
+
+.scrollable {
+    max-height: 300px;
+    overflow-y: auto;
+    padding: 10px;
+    border: 1px solid #ff914d;
+    border-radius: 8px;
+    background-color: #333333;
+}
+
+.sessionCard {
+    background: #333333;
+    border: 2px solid #ff914d;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sessionCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.manageButton {
+    background-color: #ff914d;
+    color: #333333;
+    font-size: 1em;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.manageButton:hover {
+    background-color: #e87530;
+}
+
+.timerBox {
+    text-align: center;
+    padding: 20px;
+    background: #333333;
+    border: 2px solid #ff914d;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+#timerDisplay {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.timerButtons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.startButton {
+    background-color: #ff914d;
+    color: #333333;
+    font-size: 1em;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.pauseButton {
+    background-color: #ff914d;
+    color: #333333;
+    font-size: 1em;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.resetButton {
+    background-color: #ff914d;
+    color: #333333;
+    font-size: 1em;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.startButton:hover {
+    background-color: #e87530;
+}
+
+.pauseButton:hover {
+    background-color: #e87530;
+}
+
+.resetButton:hover {
+    background-color: #e87530;
+}

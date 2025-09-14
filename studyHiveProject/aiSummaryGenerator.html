@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHive</title>
+    <link rel="stylesheet" href="aiSummaryGenerator.css">
+</head>
+<body>
+    <div class="container">
+        <a href="dashboard.html" id="db">DashBoard</a>
+        <a href="signin.html" id="lg">Logout</a>
+        <header class="banner">
+            <h1>AI-Powered Content Summarization</h1>
+            <p>Upload your study materials and let AI to generate summaries to enhance your learning experience with StudyHive</p>
+        </header>
+        
+        <section class="uploadSection">
+            <h2>Upload Your Study Material</h2>
+            <div class="uploadArea">
+                <label for="fileUpload" class="uploadLabel">Choose a file:</label>
+                <input type="file" id="fileUpload" class="fileInput">
+                <button class="uploadButton">Upload</button>
+            </div>
+        </section>
+
+        <section class="summarySection">
+            <h2>View AI-Generated Summary For Your Study Material</h2>
+            <textarea id="summaryOutput" class="summaryBox" readonly>Upload a file to generate a summary...</textarea>
+        </section>
+
+        <footer class="actionButtons">
+            <button class="saveButton">Save Summary</button>
+            <button class="clearButton">Clear</button>
+        </footer>
+    </div>
+</body>
+</html>
